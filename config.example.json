@@ -1,0 +1,14 @@
+{
+  "bot_token": "YOUR_BOT_TOKEN",
+  "chat_id": "YOUR_CHAT_ID",
+  "api_id": 0,
+  "api_hash": "YOUR_API_HASH",
+  "channels": [
+    "cgfreelance", "cgAIFreelance",
+    "matchmove_vfx", "prodjob", "art_job_digital"
+  ],
+  "min_score": 4,
+  "fresh_days": 21,
+  "tg_pages": 3,
+  "usd_rub": 83.5
+}
