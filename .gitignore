@@ -1,0 +1,13 @@
+config.json
+*.session
+*.session-journal
+mmwatch.db
+run.log
+run.log.1
+digest.md
+contacts.html
+contacts_seed.txt
+dump_*.html
+__pycache__/
+temp_out.txt
+temp_err.txt
