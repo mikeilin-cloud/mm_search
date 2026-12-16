@@ -1,0 +1,6 @@
+# person|role|company|kind|email|tg|site|tags|note
+# kind: vendor / hr / sup / producer / studio / platform / client / net
+# Заполняйте приватно; в репозиторий не коммитьте.
+Example Vendor|matchmove supervisor, vendor|Example Studio|vendor||@example_vendor||matchmove,pool|write into contractor pool
+Example HR|HR|Example Studio|hr|jobs@example.studio|@example_hr|example.studio|matchmove|
+Example Producer|producer office|Example Production|producer|office@example.prod||example.prod|producer|ask to forward to VFX producer
